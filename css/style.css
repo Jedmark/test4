@@ -1,0 +1,669 @@
+/*
+----------bodies/html web page------------
+*/
+.zerobod {
+    background-color: #F4F9FF;
+}
+
+.firstbod {
+    background-color: #FFFFFF;
+}
+
+.secondbod {
+    background-color: #EAF6F4;
+}
+
+.thirdbod {
+    background-color: #FFFFFF;
+}
+
+.fourthbod {
+    background-color: #F7F9FC;
+}
+
+.fifthbod {
+    background-color: #F0F7FF;
+}
+
+/*
+---------header---------
+*/
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  margin: 0; 
+  background: white;
+  text-align: left;
+  padding: 5px 0; 
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0b63f6;
+}
+
+.theme-btn {
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #e8eef6;
+  color: #1f2933;
+  border: 1px solid #d3dce8;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.theme-btn:hover {
+  background: #211e21;
+  color: white;
+}
+/*
+--------------header end---------------
+*/
+
+/*
+------------navigators/body-----------
+*/
+.nav {
+    display: flex;
+    gap: 12px;
+    text-align: center;
+}
+
+.nav li {
+    float: right;
+	margin-top:5px;
+	display: block;
+	color: rgb(206, 206, 206);
+    background-color: #0b63f6;
+	font-size: 14px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	text-align: center;
+	padding: 20px 30px;
+}
+
+.nav li:hover {
+    background: #6981b9;
+}
+/*
+-----------------end navigators/body-------------------
+*/
+
+/*
+----------Dark Mode or Light Mode------------
+*/
+
+/* "Batasan Hills Clinic" Logo Box */
+body.dark-mode .topbar .logo {
+  background-color: #1e293b;
+  color: #60a5fa;
+  border: 1px solid #334155;
+}
+
+/* Navigation Buttons (HOME PAGE, DOCTORS AND SERVICES, etc.) */
+body.dark-mode .nav a,
+body.dark-mode .nav li {
+  background-color: #172554;
+  color: #e2e8f0;
+  border: 1px solid #1e40af;
+}
+
+body.dark-mode .nav a:hover,
+body.dark-mode .nav li:hover {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+body.dark-mode .nav a.active,
+body.dark-mode .nav a.active li {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+body.dark-mode {
+  --bg: #0b1120;
+  --surface: #1e293b;
+  --soft: #162033;
+  --chip: #1e3a8a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #334155;
+  background-color: #0b1120;
+  color: #f1f5f9;
+}
+
+/* Shared Topbar, Nav & Footer (All 5 Pages) */
+body.dark-mode .topbar {
+  background-color: #111827;
+  border-bottom: 1px solid #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode .theme-btn {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+}
+
+body.dark-mode .theme-btn:hover {
+  background-color: #334155;
+}
+
+body.dark-mode .nav {
+  background-color: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+body.dark-mode .nav a,
+body.dark-mode .nav li {
+  color: #e2e8f0;
+}
+
+body.dark-mode .nav a:hover,
+body.dark-mode .nav li:hover {
+  background-color: #334155;
+}
+
+body.dark-mode .footer {
+  background-color: #111827;
+  border-top: 1px solid #334155;
+  color: #94a3b8;
+}
+
+/* Headings & Subtitles (All 5 Pages) */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4 {
+  color: #f8fafc;
+}
+
+body.dark-mode .sub,
+body.dark-mode .subtitle {
+  color: #94a3b8;
+}
+
+/* 1st Page: Home (.zerobod) */
+body.dark-mode.zerobod .box1,
+body.dark-mode.zerobod .card {
+  background-color: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode.zerobod .box1 p,
+body.dark-mode.zerobod .service {
+  color: #cbd5e1;
+}
+
+body.dark-mode.zerobod .info {
+  color: #e2e8f0;
+}
+
+body.dark-mode.zerobod .badge,
+body.dark-mode.zerobod .tag {
+  background-color: #1e3a8a;
+  color: #93c5fd;
+  border-color: #2563eb;
+}
+
+body.dark-mode.zerobod .first-image {
+  background-color: #132a2e;
+  border-color: #1f4e54;
+  color: #5eead4;
+}
+
+body.dark-mode.zerobod .card-img1,
+body.dark-mode.zerobod .card-img2,
+body.dark-mode.zerobod .card-img3 {
+  background-color: #172554;
+  border-color: #1e40af;
+  color: #93c5fd;
+}
+
+body.dark-mode.zerobod .btn-secondary {
+  background-color: #334155;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+body.dark-mode.zerobod .view-all {
+  color: #60a5fa;
+}
+
+/* 2nd Page: Doctors & Services (.firstbod) */
+body.dark-mode.firstbod .filters,
+body.dark-mode.firstbod .card,
+body.dark-mode.firstbod .empty-filter {
+  background-color: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode.firstbod .field label {
+  color: #e2e8f0;
+}
+
+body.dark-mode.firstbod .field input,
+body.dark-mode.firstbod .field select {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode.firstbod .service,
+body.dark-mode.firstbod .empty-filter span {
+  color: #94a3b8;
+}
+
+body.dark-mode.firstbod .details,
+body.dark-mode.firstbod .empty-filter strong {
+  color: #e2e8f0;
+}
+
+body.dark-mode.firstbod .tag {
+  background-color: #1e3a8a;
+  color: #93c5fd;
+}
+
+body.dark-mode.firstbod .room {
+  color: #2dd4bf;
+}
+
+body.dark-mode.firstbod .card-img1,
+body.dark-mode.firstbod .card-img2,
+body.dark-mode.firstbod .card-img3,
+body.dark-mode.firstbod .card-img4,
+body.dark-mode.firstbod .card-img5,
+body.dark-mode.firstbod .card-img6 {
+  background-color: #172554;
+  border-color: #1e40af;
+  color: #93c5fd;
+}
+
+body.dark-mode.firstbod .btn-secondary {
+  background-color: #334155;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+/* 3rd Page: Book Appointment & Slip (.secondbod) */
+body.dark-mode.secondbod .panel,
+body.dark-mode.secondbod .empty,
+body.dark-mode.secondbod .appt,
+body.dark-mode.secondbod .side-slip-wrap .card {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode.secondbod input,
+body.dark-mode.secondbod select,
+body.dark-mode.secondbod textarea {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode.secondbod .ghost-btn,
+body.dark-mode.secondbod .view-btn {
+  background-color: #334155;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+body.dark-mode.secondbod .count,
+body.dark-mode.secondbod .appt .chip,
+body.dark-mode.secondbod .reference {
+  background-color: #1e3a8a;
+  color: #93c5fd;
+}
+
+body.dark-mode.secondbod .appt .datetime,
+body.dark-mode.secondbod .slip-clinic,
+body.dark-mode.secondbod .details dd {
+  color: #f8fafc;
+}
+
+body.dark-mode.secondbod .appt p,
+body.dark-mode.secondbod .empty span,
+body.dark-mode.secondbod .slip-address,
+body.dark-mode.secondbod .ref-label,
+body.dark-mode.secondbod .details dt,
+body.dark-mode.secondbod .side-slip-wrap .card p {
+  color: #94a3b8;
+}
+
+body.dark-mode.secondbod .confirm-banner {
+  background-color: #064e3b;
+  border-color: #059669;
+  color: #a7f3d0;
+}
+
+/* 4th Page: About Team (.fourthbod) */
+body.dark-mode.fourthbod .member {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+body.dark-mode.fourthbod .member p {
+  color: #cbd5e1;
+}
+
+body.dark-mode.fourthbod .role {
+  background-color: #132a2e;
+  color: #5eead4;
+}
+
+body.dark-mode.fourthbod .avatar {
+  background-color: #1e3a8a;
+  color: #93c5fd;
+}
+
+/* 5th Page: Contact Us (.fifthbod) */
+body.dark-mode.fifthbod .panel {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+body.dark-mode.fifthbod input,
+body.dark-mode.fifthbod textarea {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode.fifthbod .info p {
+  color: #cbd5e1;
+}
+
+/*
+---------------end Dark Mode or Light Mode------------------------
+*/
+
+/*
+-----------------Highlighted Navigators--------------------
+*/
+
+/* =========================================================
+   NOTICEABLE CLICKED / ACTIVE NAV HIGHLIGHT (ALL 5 PAGES)
+   Paste at the bottom of style.css.css
+   ========================================================= */
+
+/* Light Mode: Clicked / Active Nav Item */
+.nav a.active,
+.nav a.active li,
+.nav a:active,
+.nav a:active li,
+.nav li.active {
+  background-color: #3c82fb !important;
+  color: #0f172a !important;
+  border-color: #2863c8 !important;
+  box-shadow: 0 0 0 3px rgba(0, 48, 115, 0.45), 0 4px 12px rgba(9, 27, 67, 0.2) !important;
+  font-weight: 800 !important;
+  transform: translateY(-1px);
+}
+
+/* Dark Mode: Clicked / Active Nav Item */
+body.dark-mode .nav a.active,
+body.dark-mode .nav a.active li,
+body.dark-mode .nav a:active,
+body.dark-mode .nav a:active li,
+body.dark-mode .nav li.active {
+  background-color: #06b6d4 !important;
+  color: #04131a !important;
+  border-color: #22d3ee !important;
+  box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.45), 0 4px 14px rgba(0, 0, 0, 0.5) !important;
+  font-weight: 800 !important;
+  transform: translateY(-1px);
+}
+
+/*
+----------------end Highlighted Navigator---------------------
+
+/*
+====================media======================
+*/
+
+/* 
+----------------Large Desktop / Widescreen Media---------------
+*/
+@media (min-width: 1280px) {
+  /* 1st Page: Home | 2nd Page: Doctors & Services | 3rd Page: Book Appointment & Slip | 4th Page: About Team | 5th Page: Contact Us */
+  .zerobod .box1,
+  .zerobod .specialists,
+  .firstbod .page,
+  .secondbod main,
+  .fourthbod main,
+  .fifthbod main {
+    max-width: 1240px;
+  }
+}
+
+/* 
+----------------Laptop & Standard Desktop---------------
+*/
+@media (min-width: 1024px) and (max-width: 1279px) {
+  /* 1st Page: Home | 2nd Page: Doctors & Services */
+  .zerobod .box1,
+  .zerobod .specialists,
+  .firstbod .page {
+    max-width: 1100px;
+  }
+}
+
+/* 
+----------------Tablet Landscape & Small Laptop---------------
+*/
+@media (max-width: 1024px) {
+  /* 1st Page: Home */
+  .zerobod .box1 {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .zerobod .box1 h1 {
+    font-size: 2rem;
+  }
+
+  /* 1st Page: Home & 2nd Page: Doctors & Services */
+  .firstbod .cards,
+  .zerobod .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* 3rd Page: Book Appointment & Slip */
+  .secondbod .book-layout {
+    gap: 20px;
+  }
+
+  /* 5th Page: Contact Us */
+  .fifthbod .contact-layout {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 22px;
+  }
+}
+
+/* Tablet Portrait (max-width: 900px) */
+@media (max-width: 900px) {
+  /* 1st Page: Home */
+  .zerobod .box1 {
+    grid-template-columns: 1fr;
+    margin: 20px 16px 0;
+    padding: 22px;
+  }
+
+  .zerobod .first-image {
+    min-height: 180px;
+  }
+
+  .zerobod .specialists {
+    margin: 28px 16px 0;
+  }
+
+  /* 1st Page: Home & 2nd Page: Doctors & Services */
+  .firstbod .cards,
+  .zerobod .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 3rd Page: Book Appointment & Slip */
+  .secondbod .book-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* 4th Page: About Team */
+  .fourthbod main {
+    padding: 28px 16px 80px;
+  }
+
+  /* 5th Page: Contact Us */
+  .fifthbod .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Mobile / Phone Landscape & Large Phones (max-width: 640px) */
+@media (max-width: 640px) {
+  /* 2nd Page: Doctors & Services */
+  .firstbod .page {
+    padding: 20px 16px;
+  }
+
+  /* 1st Page: Home | 2nd Page: Doctors & Services | 3rd Page: Book Appointment & Slip | 4th Page: About Team | 5th Page: Contact Us */
+  .firstbod .page h1,
+  .zerobod .box1 h1,
+  .secondbod h1,
+  .fourthbod h1,
+  .fifthbod h1 {
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+
+  /* 2nd Page: Doctors & Services */
+  .firstbod .filters {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  /* 1st Page: Home | 2nd Page: Doctors & Services | 4th Page: About Team */
+  .firstbod .cards,
+  .zerobod .cards,
+  .fourthbod .team-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* 1st Page: Home & 2nd Page: Doctors & Services */
+  .zerobod .card-img1,
+  .zerobod .card-img2,
+  .zerobod .card-img3,
+  .firstbod .card-img1,
+  .firstbod .card-img2,
+  .firstbod .card-img3,
+  .firstbod .card-img4,
+  .firstbod .card-img5,
+  .firstbod .card-img6 {
+    height: 170px;
+  }
+
+  /* 3rd Page: Book Appointment & Slip & 5th Page: Contact Us */
+  .secondbod .panel,
+  .fifthbod .panel {
+    padding: 20px;
+  }
+
+  .secondbod .row,
+  .fifthbod .row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  /* 3rd Page: Book Appointment & Slip */
+  .secondbod .slip-top {
+    flex-direction: column;
+  }
+
+  .secondbod .ref-box {
+    text-align: left;
+  }
+
+  .secondbod .details div {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .secondbod .details dd {
+    text-align: left;
+  }
+}
+
+/* Small Phones (max-width: 480px) */
+@media (max-width: 480px) {
+  /* 1st Page: Home */
+  .zerobod .buttons {
+    flex-direction: column;
+  }
+
+  /* 
+  ----------1st Page: Home | 2nd Page: Doctors & Services | 3rd Page: Book Appointment & Slip | 5th Page: Contact Us---------
+  */
+  .zerobod .btn,
+  .firstbod .btn,
+  .secondbod .submit-btn,
+  .secondbod .ghost-btn,
+  .fifthbod .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* 
+  ----------2nd Page: Doctors & Services & 3rd Page: Book Appointment & Slip---------
+  */
+  .firstbod .card-actions,
+  .secondbod .appt-actions {
+    flex-direction: column;
+  }
+
+  /* 
+  ----------4th Page: About Team---------
+  */
+  .fourthbod .member {
+    padding: 18px;
+  }
+
+  .fourthbod .member h3 {
+    font-size: 1.15rem;
+  }
+}
+
+/*
+================end media===============
+*/
+
+
+
+/*
+----------------footer-----------------
+*/
+.footer {
+  margin-top: 40px;
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #475569;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+/*
+----------------end footer-----------------
+*/

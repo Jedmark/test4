@@ -1,0 +1,456 @@
+/*
+=================third web page=================
+*/
+
+:root {
+  --blue: #1160ff;
+  --soft: #f3f6fb;
+  --chip: #e6efff;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #cbd5e1;
+  --bg: #f4f7fc;
+  --red: #dc2626;
+  --green: #0f9b5e;
+  --surface: #ffffff;
+  --primary: #1565ff;
+  --primary-hover: #0f52d6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 18px 50px;
+}
+
+h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 19px;
+  margin: 0 0 28px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.confirm-banner {
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  color: #166534;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+/* Layout: form | booked slots + slip */
+.book-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.right-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, .04);
+}
+
+.panel h2 {
+  margin-bottom: 20px;
+}
+
+/* Form */
+.field {
+  margin-bottom: 22px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font: inherit;
+  font-size: 17px;
+  color: var(--text);
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+  background: #fff;
+}
+
+.invalid {
+  border-color: var(--red) !important;
+}
+
+.error {
+  display: block;
+  color: var(--red);
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.submit-btn,
+.ghost-btn {
+  padding: 13px 24px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.submit-btn {
+  color: #fff;
+  background: var(--blue);
+  border: none;
+}
+
+.ghost-btn {
+  color: var(--text);
+  background: var(--chip);
+  border: 1px solid var(--border);
+}
+
+button:hover {
+  filter: brightness(.94);
+}
+
+.status {
+  margin: 14px 0 0;
+  font-weight: 600;
+}
+
+.status.ok {
+  color: var(--green);
+}
+
+.status.bad {
+  color: var(--red);
+}
+
+/* Booked slots */
+.list-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.count {
+  background: var(--chip);
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.empty {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, .04);
+}
+
+.empty strong {
+  display: block;
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+.empty span {
+  color: var(--muted);
+}
+
+.appt {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--blue);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, .04);
+}
+
+.appt-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 12px;
+}
+
+.appt .chip {
+  display: inline-block;
+  background: var(--chip);
+  color: var(--blue);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 5px 12px;
+  border-radius: 6px;
+}
+
+.appt .datetime {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.appt h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.appt p {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.appt-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.appt-actions button {
+  padding: 9px 18px;
+  font: inherit;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.view-btn {
+  background: #eef2f6;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.edit-btn {
+  background: var(--blue);
+  border: 1px solid var(--blue);
+  color: #fff;
+}
+
+.delete-btn {
+  background: var(--red);
+  border: 1px solid var(--red);
+  color: #fff;
+}
+
+/* Inline appointment slip card */
+.side-slip-wrap .card {
+  margin-top: 0;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px 26px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+.side-slip-wrap .card.card-filled {
+  border: 1.5px dashed #94a3b8;
+  padding: 24px 26px;
+}
+
+.side-slip-wrap .card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.side-slip-wrap .card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.slip-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.reference {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--chip);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.slip-clinic {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.slip-address {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.ref-box {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.ref-label {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+
+.ref-code {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: 0.02em;
+}
+
+.details {
+  margin: 0 0 20px;
+  text-align: left;
+}
+
+.details div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.details div:last-child {
+  border-bottom: 0;
+}
+
+.details dt {
+  color: var(--muted);
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.details dd {
+  margin: 0;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: right;
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.actions.actions-left {
+  justify-content: flex-start;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--primary-hover);
+}
+/*
+=================end third web page=================
+*/

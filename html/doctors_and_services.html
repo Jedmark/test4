@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Batasan Clinic | Doctors</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/doctor_and_services.css">
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</head>
+<body class="firstbod">
+  <header class="topbar">
+    <div class="logo">Batasan Hills Clinic</div>
+    <button id="themeToggle" class="theme-btn">Dark Mode</button>
+  </header>
+
+  <div class="nav">
+    <a href="../html/index.html"><li>HOME PAGE</li></a>
+    <a href="../html/doctors_and_services.html"><li>DOCTORS AND SERVICES</li></a>
+    <a href="../html/booking_appointment.html"><li>BOOK APPOINTMENT AND SLIP</li></a>
+    <a href="../html/about.html"><li>ABOUT TEAM</li></a>
+    <a href="../html/contact.html"><li>CONTACT US</li></a>
+  </div>
+
+  <main class="page">
+    <h1>Doctors, Schedules & Services</h1>
+    <p class="subtitle">
+      Search by physician name or medical service, filter by specialty, or inspect
+      full schedule details.
+    </p>
+
+    <section class="filters">
+      <div class="field">
+        <label for="search">Search Doctor or Service</label>
+        <input type="text" id="search" placeholder="Try 'Dr. Willie Ong', 'Dr. T. Berry Brazelton', 'Dr. Sandra Lee'...">
+      </div>
+
+      <div class="field">
+        <label for="specialty">Filter by Specialty</label>
+        <select id="specialty">
+          <option value="all">All Specialties</option>
+          <option value="general medicine">General Medicine</option>
+          <option value="pediatrics">Pediatrics</option>
+          <option value="dermatology">Dermatology</option>
+          <option value="cardiology">Cardiology</option>
+          <option value="dentistry">Dentistry</option>
+          <option value="ophthalmology">Ophthalmology</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="cards" id="doctorList">
+
+      <!-- doctor card 1 -->
+      <article class="card" id="doctor-card-1" data-specialty="general medicine">
+        <div class="card-img1">General Medicine</div>
+        <div class="card-meta">
+          <span class="tag">General Medicine</span>
+          <span class="room">Room 101</span>
+        </div>
+        <h3>Dr. Willie Ong, MD</h3>
+        <p class="service">General Consultation & Annual Check-up</p>
+        <p class="details">
+          <strong>Schedule:</strong> Mon, Wed, Fri<br>
+          <strong>Consultation Fee:</strong> ₱800
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="1">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+      <!-- doctor card 2 -->
+      <article class="card" id="doctor-card-2" data-specialty="pediatrics">
+        <div class="card-img2">Pediatrics</div>
+        <div class="card-meta">
+          <span class="tag">Pediatrics</span>
+          <span class="room">Room 204</span>
+        </div>
+        <h3>Dr. T. Berry Brazelton, MD</h3>
+        <p class="service">Child Wellness & Immunization</p>
+        <p class="details">
+          <strong>Schedule:</strong> Tue, Thu, Sat<br>
+          <strong>Consultation Fee:</strong> ₱950
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="2">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+      <!-- doctor card 3 -->
+      <article class="card" id="doctor-card-3" data-specialty="dermatology">
+        <div class="card-img3">Dermatology</div>
+        <div class="card-meta">
+          <span class="tag">Dermatology</span>
+          <span class="room">Room 302</span>
+        </div>
+        <h3>Dr. Sandra Lee, MD</h3>
+        <p class="service">Skin Consultation & Acne Care</p>
+        <p class="details">
+          <strong>Schedule:</strong> Mon, Thu, Sat<br>
+          <strong>Consultation Fee:</strong> ₱1,200
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="3">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+      <!-- doctor card 4 -->
+      <article class="card" id="doctor-card-4" data-specialty="cardiology">
+        <div class="card-img4">Cardiology</div>
+        <div class="card-meta">
+          <span class="tag">Cardiology</span>
+          <span class="room">Room 405</span>
+        </div>
+        <h3>Dr. Eric Topol, MD</h3>
+        <p class="service">Heart Check-up & ECG</p>
+        <p class="details">
+          <strong>Schedule:</strong> Tue, Wed, Fri<br>
+          <strong>Consultation Fee:</strong> ₱1,500
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="4">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+      <!-- doctor card 5 -->
+      <article class="card" id="doctor-card-5" data-specialty="dentistry">
+        <div class="card-img5">Dentistry</div>
+        <div class="card-meta">
+          <span class="tag">Dentistry</span>
+          <span class="room">Room 507</span>
+        </div>
+        <h3>Dr. Steve Mark Gan, DMD</h3>
+        <p class="service">Dental Cleaning & Tooth Extraction</p>
+        <p class="details">
+          <strong>Schedule:</strong> Mon, Tue, Thu<br>
+          <strong>Consultation Fee:</strong> ₱700
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="5">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+      <!-- doctor card 6 -->
+      <article class="card" id="doctor-card-6" data-specialty="ophthalmology">
+        <div class="card-img6">Ophthalmology</div>
+        <div class="card-meta">
+          <span class="tag">Ophthalmology</span>
+          <span class="room">Room 510</span>
+        </div>
+        <h3>Dr. Ming Wang, MD</h3>
+        <p class="service">Eye Exam & Vision Screening</p>
+        <p class="details">
+          <strong>Schedule:</strong> Wed, Fri, Sat<br>
+          <strong>Consultation Fee:</strong> ₱1,100
+        </p>
+        <div class="card-actions">
+          <a href="#" class="btn btn-secondary view-details-btn" data-doctor="6">View Details</a>
+          <a href="../html/booking_appointment.html" class="btn btn-primary">Book Slot</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Doctor Details Modal -->
+  <div class="modal-backdrop" id="doctorModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalDoctorName">
+      <span class="tag" id="modalSpecialty">Specialty</span>
+      <h2 id="modalDoctorName">Doctor Name</h2>
+      <p class="modal-bio" id="modalBio">Doctor biography goes here.</p>
+
+      <div class="modal-info-box">
+        <p><strong>Service:</strong> <span id="modalService"></span></p>
+        <p><strong>Experience:</strong> <span id="modalExperience"></span></p>
+        <p><strong>Clinic Room:</strong> <span id="modalRoom"></span></p>
+        <p><strong>Available Days:</strong> <span id="modalDays"></span></p>
+        <p><strong>Time Slots:</strong> <span id="modalSlots"></span></p>
+        <p><strong>Consultation Fee:</strong> <span id="modalFee"></span></p>
+      </div>
+
+      <a href="../html/booking_appointment.html" class="btn btn-primary modal-book-btn" id="modalBookBtn">
+        Schedule With Doctor
+      </a>
+
+      <hr class="modal-divider">
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary modal-close-btn" id="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!--footer-->
+  <footer class="footer">
+    ©2026 Batasan Hills Medical & Diagnostic Clinic — WS101 Web Systems Project
+  </footer>
+</body>
+</html>

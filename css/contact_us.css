@@ -1,0 +1,105 @@
+/*
+=================sixth web page=================
+*/
+
+/*
+----------contact us----------------------
+*/
+
+:root {
+  --blue: #1160ff;
+  --soft: #f3f6fb;
+  --text: #111827;
+  --muted: #4b5563;
+  --border: #cbd5e1;
+  --bg: #f4f7fc;
+  --red: #dc2626;
+  --green: #0f9b5e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main { max-width: 1200px; margin: 0 auto; padding: 30px 18px; }
+h1 { font-size: 40px; font-weight: 800; margin: 0 0 6px; }
+.sub { color: var(--muted); font-size: 19px; margin: 0 0 28px; }
+
+/* Layout */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+.panel {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px;
+}
+.panel h2 { margin: 0 0 22px; font-size: 26px; font-weight: 800; }
+
+/* Form */
+.field { margin-bottom: 26px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+label { display: block; font-weight: 700; margin-bottom: 8px; }
+input, textarea {
+  width: 100%;
+  padding: 15px 16px;
+  font: inherit;
+  font-size: 17px;
+  color: var(--text);
+  background: var(--soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+textarea { resize: vertical; min-height: 140px; }
+::placeholder { color: #9ca3af; }
+input:focus, textarea:focus {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+  background: #fff;
+}
+input.invalid, textarea.invalid { border-color: var(--red); }
+.error { display: block; color: var(--red); font-size: 14px; margin-top: 6px; min-height: 0; }
+
+.submit-btn {
+  padding: 14px 24px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 17px;
+  color: #fff;
+  background: var(--blue);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.submit-btn:hover { filter: brightness(.93); }
+.success { color: var(--green); font-weight: 600; margin: 14px 0 0; }
+
+/* Info card */
+.info h4 { margin: 0 0 4px; font-size: 17px; font-weight: 700; }
+.info p { margin: 0 0 18px; color: var(--muted); line-height: 1.5; }
+.info p:last-child { margin-bottom: 0; }
+
+/* Responsive */
+@media (max-width: 800px) {
+  .contact-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  h1 { font-size: 30px; }
+  .row { grid-template-columns: 1fr; gap: 0; }
+  .panel { padding: 22px; }
+}
+
+/*
+------------contact us end-------------------
+*/
+
+/*
+=================end sixth web page=================
+*/

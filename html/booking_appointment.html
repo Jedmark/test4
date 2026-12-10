@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Batasan Clinic | Appointment</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/book_appointment.css">
+  <script src="../js/data.js" defer></script>
+  <script src="../js/main.js"></script>
+  
+</head>
+<body class="secondbod">
+  <header class="topbar">
+    <div class="logo">Batasan Hills Clinic</div>
+    <button id="themeToggle" class="theme-btn">Dark Mode</button>
+  </header>
+
+  <div class="nav">
+    <a href="../html/index.html"><li>HOME PAGE</li></a>
+    <a href="../html/doctors_and_services.html"><li>DOCTORS AND SERVICES</li></a>
+    <a href="../html/booking_appointment.html"><li>BOOK APPOINTMENT AND SLIP</li></a>
+    <a href="../html/about.html"><li>ABOUT TEAM</li></a>
+    <a href="../html/contact.html"><li>CONTACT US</li></a>
+  </div>
+
+  <main>
+    <h1>Book & Manage Appointments</h1>
+    <p class="sub">Schedule a new visit, edit an existing reservation, or cancel a slot. Double-booking the same doctor, date, and time is automatically blocked.</p>
+
+    <div class="confirm-banner" id="confirmBanner" role="status" hidden></div>
+
+    <div class="book-layout">
+      <!-- LEFT form -->
+      <section class="panel">
+        <h2 id="formTitle">New Appointment Form</h2>
+        <form id="apptForm" novalidate>
+          <div class="field">
+            <label for="pname">Patient Full Name *</label>
+            <input type="text" id="pname" placeholder="Jeo Ong Dela Cruz" autocomplete="name" aria-required="true" required>
+            <span class="error" id="pnameError"></span>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="pemail">Email Address *</label>
+              <input type="email" id="pemail" placeholder="jeo@example.com" aria-required="true" required>
+              <span class="error" id="pemailError"></span>
+            </div>
+            <div class="field">
+              <label for="pmobile">PH Mobile Number *</label>
+              <input type="tel" id="pmobile" placeholder="09123456789 or +639171234567" autocomplete="tel" aria-required="true" required>
+              <span class="error" id="pmobileError"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="doctor">Doctor &amp; Specialty *</label>
+            <select id="doctor" aria-required="true" required>
+              <option value="">--Select Services First--</option>
+              <option value="general medicine">Dr. Willie Ong - General Medicine - ₱800</option>
+              <option value="pediatrics">Dr. T. Berry Brazelton - Pediatrics - ₱950</option>
+              <option value="dermatology">Dr. Sandra Lee - Dermatology - ₱1,200</option>
+              <option value="cardiology">Dr. Eric Topol - Cardiology - ₱1,500</option>
+              <option value="dentistry">Dr. Steve Mark Gan - Dentistry - ₱700</option>
+              <option value="ophthalmology">Dr. Ming Wang - Ophthalmology - ₱1,100</option>
+            </select>
+            <span class="error" id="doctorError"></span>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="date">Appointment Date *</label>
+              <input type="date" id="date" aria-required="true" required>
+              <span class="error" id="dateError"></span>
+            </div>
+            <div class="field">
+              <label for="slot">Time Slot *</label>
+              <select id="slot" aria-required="true" required>
+                <option value="">-- Select doctor first --</option>
+              </select>
+              <span class="error" id="slotError"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Symptoms / Notes (Optional)</label>
+            <textarea id="notes" rows="3" placeholder="Mild cough, follow-up lab review, etc."></textarea>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="submit-btn" id="submitBtn">Save Appointment</button>
+            <button type="button" class="ghost-btn" id="cancelEditBtn" hidden>Cancel Edit</button>
+          </div>
+          <p class="status" id="status" role="status"></p>
+        </form>
+      </section>
+
+      <!-- RIGHT booked slots + side slip -->
+      <div class="right-stack">
+        <section>
+          <div class="list-head">
+            <h2>Booked Slots</h2>
+            <span class="count" id="count">0 bookings</span>
+          </div>
+          <div id="list">
+            <div class="empty">
+              <strong>No appointments saved yet.</strong>
+              <span>Use the form on the left to create your first clinic booking.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="side-slip-wrap" id="inlineSlipSection">
+          <div class="list-head">
+            <h2>Appointment Slip</h2>
+            <span class="count" id="slipStatusTag">Preview</span>
+          </div>
+          <div class="card card-filled" id="slip-card" aria-live="polite">
+            <h2>No Appointment Slip Available</h2>
+            <p>Click "View Slip" on any booking or save an appointment to see it here.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!--footer-->
+  <footer class="footer">
+    ©2026 Batasan Hills Medical &amp; Diagnostic Clinic — WS101 Web Systems Project
+  </footer>
+</body>
+</html>

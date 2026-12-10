@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Batasan Clinic | Contact</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/contact_us.css">
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+
+</head>
+<body class="fifthbod">
+        <header class="topbar">
+            <div class="logo">Batasan Hills Clinic</div>
+            <button id="themeToggle" class="theme-btn">Dark Mode</button>
+        </header>
+        
+        <div class="nav">
+                <a href="../html/index.html"><li>HOME PAGE</li></a>
+                <a href="../html/doctors_and_services.html"><li>DOCTORS AND SERVICES</li></a>
+                <a href="../html/booking_appointment.html"><li>BOOK APPOINTMENT AND SLIP</li></a>
+                <a href="../html/about.html"><li>ABOUT TEAM</li></a>
+                <a href="../html/contact.html"><li>CONTACT US</li></a>
+        </div>
+
+        <main>
+  <h1>Contact & Patient Feedback</h1>
+  <p class="sub">Questions about clinic schedules, lab preparation, or service feedback? Reach out below.</p>
+
+  <div class="contact-layout">
+
+    <!-- Form -->
+    <section class="panel">
+      <h2>Send a Message</h2>
+      <form id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" placeholder="Chrisostomo Ibarra" autocomplete="name">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="chrisostomo@example.com" autocomplete="email">
+            <span class="error" id="emailError"></span>
+          </div>
+          <div class="field">
+            <label for="mobile">Mobile Number *</label>
+            <input type="tel" id="mobile" placeholder="09123456789" autocomplete="tel">
+            <span class="error" id="mobileError"></span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="message">Message or Feedback *</label>
+          <textarea id="message" rows="5" placeholder="Write your inquiry or feedback (at least 10 characters)..."></textarea>
+          <span class="error" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Feedback</button>
+        <p class="success" id="successMsg" role="status"></p>
+      </form>
+    </section>
+
+    <!-- Info -->
+    <aside class="panel info">
+      <h2>Clinic Hours & Location</h2>
+
+      <h4>Clinic Address</h4>
+      <p>1st Floor, HealthHub Building, Batasan Hills, Quezon City</p>
+
+      <h4>Operating Hours</h4>
+      <p>Monday - Saturday, 5:00 AM - 8:00 PM (Closed on Sundays & Holidays)</p>
+
+      <h4>Front Desk & Hotline</h4>
+      <p>(02) 8123-4567 • 0909-090-9090</p>
+
+      <h4>Email Support</h4>
+      <p>support@batasanhillsclinic.ph</p>
+    </aside>
+
+  </div>
+</main>
+
+    <!--footer-->
+    <footer class="footer">
+        ©2026 Batasan Hills Medical & Diagnostic Clinic — WS101 Web Systems Project
+    </footer>
+</body>
+</html>
